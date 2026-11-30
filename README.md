@@ -169,7 +169,7 @@ public class MainActivity extends Activity
 - Distance: 0.0 cm
 - Background: Red
 
-![Proximity Sensor - Object is NEAR](screenshots/proximity-near.png)
+<img width="705" height="1536" alt="image" src="https://github.com/user-attachments/assets/e6ed5fb8-7da1-4692-ae92-95d248e8e38f" />
 
 ### 2. Object is FAR
 
@@ -177,8 +177,9 @@ public class MainActivity extends Activity
 - Message: OBJECT IS FAR
 - Distance: 5.0 cm
 - Background: Green
+  
+<img width="705" height="1536" alt="image" src="https://github.com/user-attachments/assets/7cbbb09e-3562-4d42-9962-b72a12d47a1c" />
 
-![Proximity Sensor - Object is FAR](screenshots/proximity-far.png)
 
 ## RESULT
 
