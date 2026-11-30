@@ -1,5 +1,9 @@
 # Ex.No: 5 – Develop a Simple Application for Proximity Sensor Using Sensor Manager in Android Studio
 
+#### Name: Khamalraaj S
+#### Roll.No: 212224230122
+
+
 ## AIM
 
 To develop a simple Android application to detect nearby objects using the Proximity Sensor with Sensor Manager in Android Studio.
